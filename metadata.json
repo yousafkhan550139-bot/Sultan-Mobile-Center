@@ -1,0 +1,6 @@
+{
+  "name": "Sultan Mobile Center",
+  "description": "Premium mobile accessories shop with custom reviews, interactive loyalty/rewards tracker, and administrator business dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
